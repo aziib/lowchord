@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://github.com/aziib/lowchord/releases/latest">
-    <img src="https://img.shields.io/badge/Download-LowChord%20v1.0.4%20APK-00D4FF?style=for-the-badge&logo=android&logoColor=white" alt="Download LowChord v1.0.4 APK" />
+    <img src="https://img.shields.io/badge/Download-LowChord%20v1.0.5%20APK-00D4FF?style=for-the-badge&logo=android&logoColor=white" alt="Download LowChord v1.0.5 APK" />
   </a>
   <a href="https://ko-fi.com/megaaziib">
     <img src="https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" />
@@ -80,11 +80,11 @@ LowChord ships with **three synchronized themes** (**Midnight Dark**, **Pure Bla
 
 ## ✨ Highlights & Features
 
-- **48 Hand-Tuned Synthesizer Voices:**
+- **50 Hand-Tuned Synthesizer Voices:**
   - **28 Classic Voices** (`01 Saw` through `28 Ocean`) spanning analog synths, acoustic & electric pianos, organs, strings, brass, guitars, woodwinds, vocals, FM bells, and ambient pads.
   - **6 Unison + Auto-Bass Presets** (`29 WaveSaw`, `30 SkyGlide`, `31 PulsePad`, plus `-1` octave matched-bass editions `32 NeonBass`, `33 TitanSky`, `34 GrooveSub`).
   - **8 Modern Bass Presets** (`35 RetroBass`, `36 CyberBass`, `37 DubWobble`, `38 FastWub16`, `39 GrowlBass`, `40 Acid303`, `41 ReeseDnB`, `42 Sub808Bss`).
-  - **6 Realistic Acoustic, Daft Punk & Talkbox Presets** (`43 RealPiano` no-legato grand, `44 RockGtr`, `45 AcousGtr`, `46 Violin`, `47 DaftSynth`, `48 Talkbox`).
+  - **8 Realistic Acoustic, French-House, Ocarina & Color Bass Presets** (`43 RealPiano` no-legato grand, `44 RockGtr`, `45 AcousGtr`, `46 Violin`, `47 DaftSynth`, `48 Talkbox`, `49 Ocarina`, `50 ColorBass`).
 - **9 Play Modes & 10 Musical Scales:** `PLAY`, `STRUM`, `LEAD` (monophonic legato), `DRONE`, `ARP` (tempo-synced), `REPEAT`, `DRUMS`, `BEAT`, and `CUSTOM` across 10 scales (`Major`, `Minor`, `Dorian`, `Mixolydian`, `Lydian`, `Harmonic Minor`, `Melodic Minor`, `Pentatonic`, `Blues`, `Phrygian`).
 - **12 Physical Stereo Drum Kits × 21 Live Voices + Auto-Rolls:** From acoustic `STUDIO LIVE`, `CLUB 909`, and `JAZZ BRUSH` to `AFRO PERC`, `AMAPIANO`, `TRAP 808`, `LATIN PERC`, `BOOM BAP`, `TECHNO IND`, `PHONK`, `LINN 80S`, and `DNB BREAK` — expanded live with Left Analog Bank B, Bank C (Afro/World), pitch shift (`±5 st`), and tempo-synced `1/8`, `1/16`, `1/32`, and `Triplet` rolls.
 - **112 Built-in Beat Grooves (`14 Styles × 8 Variations`):** Bank A (`ROCK`, `BREAK`, `DUB`, `FUNK`, `HOUSE`, `DEMBOW`, `SWING`) + Bank B (`AFROBEATS`, `AMAPIANO`, `TECHNO`, `TRAP`, `DNB`, `AFROHOUSE`, `PHONK`) with live Left-Analog fills (`↗`) and breakdowns (`↘`). Beats keep playing seamlessly when you switch into `CUSTOM` or any chord mode!
@@ -110,13 +110,13 @@ LowChord automatically detects your display configuration and attached hardware 
 
 ## 🚀 Installation & Setup
 
-### 1. Download & Install the APK (`v1.0.4`)
-1. Download **[LowChord-v1.0.4.apk](https://github.com/aziib/lowchord/releases/latest)** from **[GitHub Releases](https://github.com/aziib/lowchord/releases)**.
+### 1. Download & Install the APK (`v1.0.5`)
+1. Download **[LowChord-v1.0.5.apk](https://github.com/aziib/lowchord/releases/latest)** from **[GitHub Releases](https://github.com/aziib/lowchord/releases)**.
 2. On your Android handheld or phone, allow installing APKs from your browser or file manager (**Settings → Apps → Special app access → Install unknown apps**).
-3. Tap `LowChord-v1.0.4.apk` to install **LowChord** (`com.romram.lowchord`).
+3. Tap `LowChord-v1.0.5.apk` to install **LowChord** (`com.romram.lowchord`).
 4. *(Optional — via ADB from PC):*
    ```bash
-   adb install -r LowChord-v1.0.4.apk
+   adb install -r LowChord-v1.0.5.apk
    ```
 
 ### 2. First Launch on Dual-Screen Handhelds (Retroid Pocket Duo)
@@ -165,13 +165,13 @@ LowChord maps the 7 authentic staggered HiChord keys to comfortable thumb & trig
 
 > Looking for the complete step-by-step setup & playing manual with all 42 instruments, 12 drum kits, 112 beat grooves, 6-track looper recipes, and DAW MIDI guides? Visit the **[LowChord GitHub Wiki](https://github.com/aziib/lowchord/wiki)** (or read **[`docs/TUTORIALS.md`](docs/TUTORIALS.md)**).
 
-### 1. Browsing 48 Instruments & Sculpting FX
+### 1. Browsing 50 Instruments & Sculpting FX
 | Top Screen Sound Browser (`YELLOW MENU • SOUND (42)`) | Bottom Mini-OLED (`SOUND 40/42`) |
 | :---: | :---: |
 | ![Sound Browser Top](docs/screenshots/sound_browser_top.png) | ![Sound Browser Bottom](docs/screenshots/sound_browser_bottom.png) |
 
 1. Tap the **Yellow `SOUND FX`** button (or press `L2 + X` / `Select` twice) to open the **Sound Browser**.
-2. Use **D-Pad `◀` / `▶`** to step through all **48 instruments** (`01 Saw` → `48 Talkbox`), or press **D-Pad `▼`** to randomize patch + FX!
+2. Use **D-Pad `◀` / `▶`** to step through all **50 instruments** (`01 Saw` → `50 ColorBass`), or press **D-Pad `▼`** to randomize patch + FX!
 3. Press **D-Pad `▲`** (or tap **Yellow** again) to open the **9-parameter FX menu** (`CUTOFF`, `RESONANCE`, `CHORUS`, `DELAY`, `REVERB`, `FLANGER`, `TREMOLO`, `GLIDE`, `LFO RATE`).
 4. **Quick Top-Screen Knobs:** Drag vertically on the four rotary knobs (`CUTOFF`, `RESONANCE`, `CHORUS`, `REVERB`) on the Top Studio Companion anytime for instant DAW-style tweaking — or tap `01 SAW`, `C MAJOR`, `PLAY • 120 BPM`, or `BASS` / `V.LEAD` / `INV` directly on the top header bar!
 

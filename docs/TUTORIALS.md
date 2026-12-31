@@ -114,6 +114,8 @@
 | `46` | **Violin** | Real bowed solo violin — rosin bow onset, 3-formant spruce body & delayed natural vibrato |
 | `47` | **DaftSynth** | Daft Punk French-house funk synth — punchy Juno/Minimoog saw + PWM stack & brassy filter snap |
 | `48` | **Talkbox** | Daft Punk / funk vocal talkbox — buzz-saw carrier through sweeping triple vocal vowel formants |
+| `49` | **Ocarina** | Classic *Zelda: Ocarina of Time* ceramic vessel flute — hollow sine, breath chiff & singing 5.1 Hz vibrato |
+| `50` | **ColorBass** | Virtual Riot-style melodic Color Bass — aggressive FM growl routed through pitched 3-band chordal resonators + clean sub |
 
 ### Sculpting FX (Two Ways)
 1. **Top Screen Draggable Rotary Knobs:** Touch and drag **up/down** (zero touch slop, instant response) on **`CUTOFF`**, **`RESONANCE`**, **`CHORUS`**, or **`REVERB`** on the Top Companion screen.
