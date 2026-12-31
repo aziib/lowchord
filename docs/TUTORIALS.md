@@ -249,8 +249,10 @@ Press **`Back`** (or tap **`SET`** on single-screen/phone layouts) to toggle the
 | **`METRONOME`** | `ON` / `OFF` | Tempo-synced woodblock click (`Accent` on Beat 1). |
 | **`UI SOUNDS`** | `ON` / `OFF` | Subtle HiChord-style navigation beeps (octave shifts stay silent for clean live playing). |
 | **`MIDI AUDIO`** | `SYN+MIDI` / `MIDI ONLY` | `MIDI ONLY` mutes internal DSP audio while outputting USB MIDI. |
-| **`SAVE SESSION`** | `SAVE` / `OVERWRITE` | Persists full studio snapshot (key, scale, octave, voice, FX, drum kit, beat, BPM, theme, and all 63 custom chords). |
-| **`LOAD SESSION`** | `READY` / `EMPTY` | Restores your last saved session cleanly. |
+| **`SESSION SLOT`** | `◀ #1/10 ●/○ ▶` | Select any of **10 independent session slots (`#1`–`#10`)** using `◀`/`▶` arrows or D-Pad `◀`/`▶`. |
+| **`SAVE SESSION`** | `SAVE #X` / `OVERWRITE #X` | Saves or overwrites the selected slot with your full studio snapshot (key, scale, octave, voice, FX, drum kit, beat, BPM, theme, and all 63 custom chords). |
+| **`LOAD SESSION`** | `LOAD #X` / `EMPTY` | Restores the selected session slot instantly. |
+| **`RESET SESSION`** | `DELETE #X` / `EMPTY` | Permanently deletes the selected session slot after a **warning confirmation popup** (`CANCEL` / `DELETE #X`). |
 | **`RESET DEFAULT`** | `FACTORY` → `CONFIRM?` | Requires a second press within 3 seconds to prevent accidental wipes. |
 | **`ABOUT`** | `INFO` | Opens the closable About popup with creator credits (**megaaziib / Romario Martinus**), Ko-fi, GitHub Sponsors, PayPal (`paypal.me/romramgames`), and `megaaziib@gmail.com`. |
 | **`QUIT APP`** | `EXIT` | Cleanly stops audio, detaches secondary display, and closes LowChord. |

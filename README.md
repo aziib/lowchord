@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://github.com/aziib/lowchord/releases/latest">
-    <img src="https://img.shields.io/badge/Download-LowChord%20v1.0.1%20APK-00D4FF?style=for-the-badge&logo=android&logoColor=white" alt="Download LowChord v1.0.1 APK" />
+    <img src="https://img.shields.io/badge/Download-LowChord%20v1.0.2%20APK-00D4FF?style=for-the-badge&logo=android&logoColor=white" alt="Download LowChord v1.0.2 APK" />
   </a>
   <a href="https://ko-fi.com/megaaziib">
     <img src="https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" />
@@ -109,13 +109,13 @@ LowChord automatically detects your display configuration and attached hardware 
 
 ## 🚀 Installation & Setup
 
-### 1. Download & Install the APK (`v1.0.1`)
-1. Download **[LowChord-v1.0.1.apk](https://github.com/aziib/lowchord/releases/latest)** from **[GitHub Releases](https://github.com/aziib/lowchord/releases)**.
+### 1. Download & Install the APK (`v1.0.2`)
+1. Download **[LowChord-v1.0.2.apk](https://github.com/aziib/lowchord/releases/latest)** from **[GitHub Releases](https://github.com/aziib/lowchord/releases)**.
 2. On your Android handheld or phone, allow installing APKs from your browser or file manager (**Settings → Apps → Special app access → Install unknown apps**).
-3. Tap `LowChord-v1.0.1.apk` to install **LowChord** (`com.romram.lowchord`).
+3. Tap `LowChord-v1.0.2.apk` to install **LowChord** (`com.romram.lowchord`).
 4. *(Optional — via ADB from PC):*
    ```bash
-   adb install -r LowChord-v1.0.1.apk
+   adb install -r LowChord-v1.0.2.apk
    ```
 
 ### 2. First Launch on Dual-Screen Handhelds (Retroid Pocket Duo)
@@ -213,7 +213,7 @@ Press the **`Back`** button anytime to slide open the vertical **Quick Settings 
 - **`GRAPHICS`:** Toggle **`QUALITY`** (full glow & smooth curves) / **`PERF`** (battery-saving light render).
 - **`THEME`:** Cycle **`DARK`** → **`OLED BLK`** → **`CREAM`** *(you can also tap the `LowChord` logo on either screen)*.
 - **`METRONOME` / `UI SOUNDS` / `MIDI AUDIO`:** Toggle woodblock click, navigation beeps, and `SYN+MIDI` vs `MIDI ONLY`.
-- **`SAVE SESSION` / `LOAD SESSION`:** Snapshot and restore your complete setup (instrument, FX, key, scale, BPM, drum kit, beat, theme, and all 63 custom chords).
+- **`SESSION SLOT (1–10)` / `SAVE SESSION` / `LOAD SESSION` / `RESET SESSION`:** Pick any of **10 independent session slots (`#1–#10`)** to save/overwrite, load, or delete (with a warning confirmation popup before deleting) your complete setup (instrument, FX, key, scale, BPM, drum kit, beat, theme, and all 63 custom chords).
 - **`RESET DEFAULT` / `ABOUT` / `QUIT APP`:** Two-tap safety confirmation for factory reset, an **About & Support** popup (credits, donation links & source-code contact), and clean dual-screen app exit.
 
 ---
