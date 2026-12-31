@@ -27,7 +27,7 @@
   <img src="https://img.shields.io/badge/Distribution-Prebuilt%20APK%20(Closed%20Source)-8B99B2?style=flat-square" alt="Closed Source APK" />
 </p>
 
-[Features](#-highlights--features) • [Screenshots](#-screenshots--themes) • [Supported Devices](#-supported-devices--adaptive-layouts) • [Installation](#-installation--setup) • [Controls](#-retroid-pocket-duo--gamepad-controls) • [Tutorials](#-quick-tutorials) • [Full Manual](docs/TUTORIALS.md) • [Sponsor](#-support--sponsor)
+[Features](#-highlights--features) • [Screenshots](#-screenshots--themes) • [Supported Devices](#-supported-devices--adaptive-layouts) • [Installation](#-installation--setup) • [Controls](#-retroid-pocket-duo--gamepad-controls) • [Tutorials](#-quick-tutorials) • **[Full Wiki](https://github.com/aziib/lowchord/wiki)** • [Sponsor](#-support--sponsor)
 
 </div>
 
@@ -156,7 +156,7 @@ LowChord maps the 7 authentic staggered HiChord keys to comfortable thumb & trig
 
 ## 📖 Quick Tutorials
 
-> Looking for the complete reference with all 42 instruments, 12 drum kits, 112 beat grooves, and deep-dive walkthroughs? Read the full **[LowChord Tutorials & User Manual (`docs/TUTORIALS.md`)](docs/TUTORIALS.md)**.
+> Looking for the complete step-by-step setup & playing manual with all 42 instruments, 12 drum kits, 112 beat grooves, 6-track looper recipes, and DAW MIDI guides? Visit the **[LowChord GitHub Wiki](https://github.com/aziib/lowchord/wiki)** (or read **[`docs/TUTORIALS.md`](docs/TUTORIALS.md)**).
 
 ### 1. Browsing 42 Instruments & Sculpting FX
 | Top Screen Sound Browser (`YELLOW MENU • SOUND (42)`) | Bottom Mini-OLED (`SOUND 40/42`) |
