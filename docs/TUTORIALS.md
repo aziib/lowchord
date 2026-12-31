@@ -105,6 +105,16 @@
 | `41` | **ReeseDnB** | Classic dark detuned Drum & Bass Reese sub/mid bass |
 | `42` | **Sub808Bss** | Clean, booming pitched 808 sub bass with punchy attack |
 
+#### Realistic Acoustic, Daft Punk & Talkbox Bank (`43–48`)
+| # | Voice | Character |
+| :---: | :--- | :--- |
+| `43` | **RealPiano** | Concert grand acoustic piano — strictly **zero legato**, crisp felt hammer strike & decaying overtones |
+| `44` | **RockGtr** | Overdriven electric rock guitar — crisp pick pluck, tube amp crunch & 4×12 cabinet punch |
+| `45` | **AcousGtr** | Steel-string dreadnought acoustic guitar — bright pick pluck & warm wooden body resonance |
+| `46` | **Violin** | Real bowed solo violin — rosin bow onset, 3-formant spruce body & delayed natural vibrato |
+| `47` | **DaftSynth** | Daft Punk French-house funk synth — punchy Juno/Minimoog saw + PWM stack & brassy filter snap |
+| `48` | **Talkbox** | Daft Punk / funk vocal talkbox — buzz-saw carrier through sweeping triple vocal vowel formants |
+
 ### Sculpting FX (Two Ways)
 1. **Top Screen Draggable Rotary Knobs:** Touch and drag **up/down** (zero touch slop, instant response) on **`CUTOFF`**, **`RESONANCE`**, **`CHORUS`**, or **`REVERB`** on the Top Companion screen.
 2. **Yellow FX Menu (All 9 Parameters):** Tap **Yellow** twice → use **D-Pad `◀/▶`** to pick from `CUTOFF`, `RESONANCE`, `CHORUS`, `DELAY`, `REVERB`, `FLANGER`, `TREMOLO`, `GLIDE`, `LFO RATE`, and **D-Pad `▲/▼`** to adjust value.
