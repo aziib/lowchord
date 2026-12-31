@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://github.com/aziib/lowchord/releases/latest">
-    <img src="https://img.shields.io/badge/Download-LowChord%20v1.0.2%20APK-00D4FF?style=for-the-badge&logo=android&logoColor=white" alt="Download LowChord v1.0.2 APK" />
+    <img src="https://img.shields.io/badge/Download-LowChord%20v1.0.3%20APK-00D4FF?style=for-the-badge&logo=android&logoColor=white" alt="Download LowChord v1.0.3 APK" />
   </a>
   <a href="https://ko-fi.com/megaaziib">
     <img src="https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" />
@@ -87,7 +87,7 @@ LowChord ships with **three synchronized themes** (**Midnight Dark**, **Pure Bla
 - **9 Play Modes & 10 Musical Scales:** `PLAY`, `STRUM`, `LEAD` (monophonic legato), `DRONE`, `ARP` (tempo-synced), `REPEAT`, `DRUMS`, `BEAT`, and `CUSTOM` across 10 scales (`Major`, `Minor`, `Dorian`, `Mixolydian`, `Lydian`, `Harmonic Minor`, `Melodic Minor`, `Pentatonic`, `Blues`, `Phrygian`).
 - **12 Physical Stereo Drum Kits × 21 Live Voices + Auto-Rolls:** From acoustic `STUDIO LIVE`, `CLUB 909`, and `JAZZ BRUSH` to `AFRO PERC`, `AMAPIANO`, `TRAP 808`, `LATIN PERC`, `BOOM BAP`, `TECHNO IND`, `PHONK`, `LINN 80S`, and `DNB BREAK` — expanded live with Left Analog Bank B, Bank C (Afro/World), pitch shift (`±5 st`), and tempo-synced `1/8`, `1/16`, `1/32`, and `Triplet` rolls.
 - **112 Built-in Beat Grooves (`14 Styles × 8 Variations`):** Bank A (`ROCK`, `BREAK`, `DUB`, `FUNK`, `HOUSE`, `DEMBOW`, `SWING`) + Bank B (`AFROBEATS`, `AMAPIANO`, `TECHNO`, `TRAP`, `DNB`, `AFROHOUSE`, `PHONK`) with live Left-Analog fills (`↗`) and breakdowns (`↘`). Beats keep playing seamlessly when you switch into `CUSTOM` or any chord mode!
-- **63-Slot Custom Chord Mode (`7 Pads × 9 Analog Positions`):** Map any pad and any Left Analog direction to any root (including flats/sharps like `Ab/G#`, `Bb`, `Eb`, `Db/C#`, `Gb/F#`) and any of 10 chord qualities (`MAJ`, `MIN`, `DIM`, `AUG`, `SUS4`, `MAJ7`, `MIN7`, `7TH`, `MAJ9`, `MIN9`), persisted automatically.
+- **63-Slot Custom Chord Mode (`7 Pads × 9 Analog Positions`):** Map any pad and any Left Analog direction to any root (including flats/sharps like `Ab/G#`, `Bb`, `Eb`, `Db/C#`, `Gb/F#`) and any of **18 complete chord qualities** (`MAJ`, `MIN`, `DIM`, `AUG`, `SUS4`, `SUS2`, `MAJ7`, `MIN7`, `7TH`, `7SUS4`, `DIM7`, `M7B5`, `MAJ9`, `MIN9`, `9TH`, `ADD9`, `MADD9`, `6TH`), persisted automatically.
 - **Live Chord Morphing & Expressive Sticks:** Move the Left Analog Stick while holding a note to morph chord qualities without releasing. Use the Right Analog Stick for smooth **Pitch Bend**, **Vibrato / Filter Dive**, **XY Filter**, **FX Throw**, or **Glide/LFO**.
 - **6-Track Stereo Looper + 3-2-1 Count-In & Woodblock Metronome:** Layer chords, bass, lead, drums, arps, and extras directly in stereo with automatic tempo-synced 3-2-1 countdown.
 - **Class-Compliant USB-C MIDI Controller:** Plug straight into Windows/macOS DAWs like **FL Studio 2025** (Serum 2, Vital, Omnisphere, Ableton Live, Logic Pro) with MIDI notes, Pitch Bend, Mod Wheel, CC Filter/FX, optional MIDI Clock Out, and `SYN+MIDI` / `MIDI ONLY` audio modes.
@@ -109,13 +109,13 @@ LowChord automatically detects your display configuration and attached hardware 
 
 ## 🚀 Installation & Setup
 
-### 1. Download & Install the APK (`v1.0.2`)
-1. Download **[LowChord-v1.0.2.apk](https://github.com/aziib/lowchord/releases/latest)** from **[GitHub Releases](https://github.com/aziib/lowchord/releases)**.
+### 1. Download & Install the APK (`v1.0.3`)
+1. Download **[LowChord-v1.0.3.apk](https://github.com/aziib/lowchord/releases/latest)** from **[GitHub Releases](https://github.com/aziib/lowchord/releases)**.
 2. On your Android handheld or phone, allow installing APKs from your browser or file manager (**Settings → Apps → Special app access → Install unknown apps**).
-3. Tap `LowChord-v1.0.2.apk` to install **LowChord** (`com.romram.lowchord`).
+3. Tap `LowChord-v1.0.3.apk` to install **LowChord** (`com.romram.lowchord`).
 4. *(Optional — via ADB from PC):*
    ```bash
-   adb install -r LowChord-v1.0.2.apk
+   adb install -r LowChord-v1.0.3.apk
    ```
 
 ### 2. First Launch on Dual-Screen Handhelds (Retroid Pocket Duo)
@@ -185,7 +185,7 @@ Need chords outside a single key (like `Abmaj9`, `Bb7`, `Gm`, `Cm7`, `Ddim`, `Ab
 1. Tap **`EDIT CUSTOM`** in the bottom-right footer of the lower screen.
 2. Pick one of the **7 pad slots** across the top row (`L2+L1`, `L2+R1`, `R2`, `Y`, `B`, `A`, `X`).
 3. Pick one of the **9 Left Analog positions** right below (`• CTR` unpressed plus all 8 directions `↑ ↓ ← → ↖ ↗ ↙ ↘` — or simply tilt your physical Left Analog Stick to jump straight to that slot!).
-4. Choose any **Root Note** (`C` through `B`, including organized flats/sharps like `Db/C#`, `Eb`, `Gb/F#`, `Ab/G#`, `Bb`) and any **Chord Type** (`MAJ`, `MIN`, `DIM`, `AUG`, `SUS4`, `MAJ7`, `MIN7`, `7TH`, `MAJ9`, `MIN9`). Every tap auto-saves and plays an instant preview!
+4. Choose any **Root Note** (`C` through `B`, including organized flats/sharps like `Db/C#`, `Eb`, `Gb/F#`, `Ab/G#`, `Bb`) and any of **18 Chord Types** (`MAJ`, `MIN`, `DIM`, `AUG`, `SUS4`, `SUS2`, `MAJ7`, `MIN7`, `7TH`, `7SUS4`, `DIM7`, `M7B5`, `MAJ9`, `MIN9`, `9TH`, `ADD9`, `MADD9`, `6TH`). Every tap auto-saves and plays an instant preview!
 5. Tap **`✓ DONE • PLAY CUSTOM`** to perform. Moving the Left Analog Stick while holding any pad smoothly morphs between your custom voicings without releasing!
 
 ---

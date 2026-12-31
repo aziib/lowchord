@@ -127,7 +127,7 @@ Standard diatonic scales restrict you to 7 chords in one key. **Custom Mode** un
 2. **Select a Pad (Row 1):** Tap any of the 7 pad slots (`L2+L1`, `L2+R1`, `R2`, `Y`, `B`, `A`, `X`).
 3. **Select a Left Analog Position (Row 2):** Tap `• CTR` (stick released) or any of the 8 directions (`↑ ↓ ← → ↖ ↗ ↙ ↘`) — or simply **push your physical Left Analog Stick** in that direction to select it immediately!
 4. **Pick a Root Note (Rows 3–4):** Organized cleanly across all 12 chromatic tones (`C`, `Db/C#`, `D`, `Eb`, `E`, `F`, `Gb/F#`, `G`, `Ab/G#`, `A`, `Bb`, `B`).
-5. **Pick a Chord Quality (Rows 5–6):** Choose from `MAJ`, `MIN`, `DIM`, `AUG`, `SUS4`, `MAJ7`, `MIN7`, `7TH`, `MAJ9`, or `MIN9`.
+5. **Pick a Chord Quality (Rows 5–7):** Choose from **18 complete chord types**: `MAJ`, `MIN`, `DIM`, `AUG`, `SUS4`, `SUS2`, `MAJ7`, `MIN7`, `7TH`, `7SUS4`, `DIM7`, `M7B5`, `MAJ9`, `MIN9`, `9TH`, `ADD9`, `MADD9`, `6TH`.
 6. Tap **`♪ PREVIEW`** to audition the voicing (every change also auto-previews and **auto-saves** immediately).
 7. Tap **`✓ DONE • PLAY CUSTOM`** when ready to play!
 
