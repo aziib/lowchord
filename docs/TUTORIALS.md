@@ -1,7 +1,7 @@
 # LowChord — Complete Documentation & Tutorials
 
 > Complete user manual, instrument & drum kit reference, and step-by-step setup guides for **LowChord** (`com.romram.lowchord`).
-> Back to **[README](../README.md)** • **[APK Releases](https://github.com/aziib/lowchord/releases)** • **[Support on Ko-fi](https://ko-fi.com/megaaziib)**
+> Back to **[README](../README.md)** • **[Download v1.0.0 APK](https://github.com/aziib/lowchord/releases/latest)** • **[Ko-fi](https://ko-fi.com/megaaziib)** • **[PayPal](https://paypal.me/romramgames)** • **[GitHub Sponsors](https://github.com/sponsors/aziib)**
 
 ---
 
@@ -233,11 +233,11 @@ Use LowChord as a portable hardware chord & expression controller for any deskto
 
 ---
 
-## 7. Quick Settings Drawer, Themes & Session Save/Load
+## 7. Quick Settings Drawer, Themes, About Popup & Session Save/Load
 
-<p align="center">
-  <img src="screenshots/quick_settings_drawer.png" alt="Quick Settings Side Drawer" width="760" />
-</p>
+| Quick Settings Drawer (`Back` Button) | About, Credits & Support Popup |
+| :---: | :---: |
+| ![Quick Settings Side Drawer](screenshots/quick_settings_drawer.png) | ![About LowChord Popup](screenshots/about_popup.png) |
 
 Press **`Back`** (or tap **`SET`** on single-screen/phone layouts) to toggle the right-side **Quick Settings Drawer**:
 
@@ -252,6 +252,7 @@ Press **`Back`** (or tap **`SET`** on single-screen/phone layouts) to toggle the
 | **`SAVE SESSION`** | `SAVE` / `OVERWRITE` | Persists full studio snapshot (key, scale, octave, voice, FX, drum kit, beat, BPM, theme, and all 63 custom chords). |
 | **`LOAD SESSION`** | `READY` / `EMPTY` | Restores your last saved session cleanly. |
 | **`RESET DEFAULT`** | `FACTORY` → `CONFIRM?` | Requires a second press within 3 seconds to prevent accidental wipes. |
+| **`ABOUT`** | `INFO` | Opens the closable About popup with creator credits (**megaaziib / Romario Martinus**), Ko-fi, GitHub Sponsors, PayPal (`paypal.me/romramgames`), and `megaaziib@gmail.com`. |
 | **`QUIT APP`** | `EXIT` | Cleanly stops audio, detaches secondary display, and closes LowChord. |
 
 ---

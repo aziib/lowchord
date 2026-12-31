@@ -9,11 +9,17 @@
 *Built for the Retroid Pocket Duo — adaptive across dual-screen handhelds, single-screen gaming handhelds, and Android smartphones.*
 
 <p>
-  <a href="https://github.com/aziib/lowchord/releases">
-    <img src="https://img.shields.io/badge/Download-APK%20Releases-00D4FF?style=for-the-badge&logo=android&logoColor=white" alt="Download APK Releases" />
+  <a href="https://github.com/aziib/lowchord/releases/latest">
+    <img src="https://img.shields.io/badge/Download-LowChord%20v1.0.0%20APK-00D4FF?style=for-the-badge&logo=android&logoColor=white" alt="Download LowChord v1.0.0 APK" />
   </a>
   <a href="https://ko-fi.com/megaaziib">
     <img src="https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" />
+  </a>
+  <a href="https://paypal.me/romramgames">
+    <img src="https://img.shields.io/badge/Donate-PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate via PayPal" />
+  </a>
+  <a href="https://github.com/sponsors/aziib">
+    <img src="https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" />
   </a>
   <a href="mailto:megaaziib@gmail.com">
     <img src="https://img.shields.io/badge/Source%20Code-Request%20Access-6C5CE7?style=for-the-badge&logo=gmail&logoColor=white" alt="Request Source Code Access" />
@@ -35,9 +41,9 @@
 
 > [!IMPORTANT]
 > **Distribution & Source Code Policy:**
-> **LowChord is a closed-source project.** Compiled **Android APK** builds will be published on **[GitHub Releases](https://github.com/aziib/lowchord/releases)** when ready — the application source code is not publicly distributed in this repository.
+> **LowChord is a closed-source project** created by **megaaziib (Romario Martinus)**. Compiled **Android APK** builds are published on **[GitHub Releases](https://github.com/aziib/lowchord/releases/latest)** — the application source code is not publicly distributed in this repository.
 >
-> If you are interested in licensing, collaborating, or requesting access to the source code, please contact **megaaziib@gmail.com**.
+> If you are interested in purchasing, licensing, or requesting access to the source code, please contact **megaaziib@gmail.com**.
 
 ---
 
@@ -103,13 +109,13 @@ LowChord automatically detects your display configuration and attached hardware 
 
 ## 🚀 Installation & Setup
 
-### 1. Install the APK
-1. Download the latest `LowChord-vX.X.X.apk` from **[GitHub Releases](https://github.com/aziib/lowchord/releases)** (coming soon).
+### 1. Download & Install the APK (`v1.0.0`)
+1. Download **[LowChord-v1.0.0.apk](https://github.com/aziib/lowchord/releases/latest)** from **[GitHub Releases](https://github.com/aziib/lowchord/releases)**.
 2. On your Android handheld or phone, allow installing APKs from your browser or file manager (**Settings → Apps → Special app access → Install unknown apps**).
-3. Tap the downloaded APK to install **LowChord** (`com.romram.lowchord`).
+3. Tap `LowChord-v1.0.0.apk` to install **LowChord** (`com.romram.lowchord`).
 4. *(Optional — via ADB from PC):*
    ```bash
-   adb install -r LowChord-vX.X.X.apk
+   adb install -r LowChord-v1.0.0.apk
    ```
 
 ### 2. First Launch on Dual-Screen Handhelds (Retroid Pocket Duo)
@@ -141,8 +147,8 @@ LowChord maps the 7 authentic staggered HiChord keys to comfortable thumb & trig
 ### Modifiers, Navigation & Shortcuts
 | Control | Function |
 | :--- | :--- |
-| **Hold `L1`** | Temporary **`OCT -1`** while held *(transposes held chords live!)* |
-| **Hold `R1`** | Temporary **`OCT +1`** while held *(transposes held chords live!)* |
+| **Hold `L1`** | Temporary **`OCT -1`** while held *(range **`-3` to `+3`**; transposes held chords live!)* |
+| **Hold `R1`** | Temporary **`OCT +1`** while held *(range **`-3` to `+3`**; transposes held chords live!)* |
 | **Hold `L2`** | **Shift Modifier** (`L2+Y` Gray Menu, `L2+X` Yellow Menu, `L2+A` Red Menu, `L2+B` Looper Play/Stop, `L2+R2` Inversion, `L2+Start` Metronome, `L2+D-Pad ▲/▼` ±5 BPM) |
 | **D-Pad** | On Home: `◀/▶` browse 42 instruments (or 12 drum kits in Drums/Beat), `▲/▼` shift base octave (or Beat Variations `V1–V8` in Beat mode). Inside Menus: navigate & adjust parameters (`±1 BPM` in Red Menu). |
 | **Left Analog Stick** | **8-Way Chord Modifiers** (`↑` Flip Maj/Min, `↓` Sus4, `←` Dim7, `→` Maj7/m7, `↖` Aug, `↗` Dom7, `↙` 6/Sus2, `↘` 9th). Morphs chords live while held! Also switches Drum Banks/Rolls & Beat Banks/Fills. |
@@ -197,10 +203,10 @@ Need chords outside a single key (like `Abmaj9`, `Bb7`, `Gm`, `Cm7`, `Ddim`, `Ab
 
 ---
 
-### 4. Quick Settings Drawer, Themes & Session Save/Load
-<p align="center">
-  <img src="docs/screenshots/quick_settings_drawer.png" alt="Quick Settings Side Drawer on Top Screen" width="760" />
-</p>
+### 4. Quick Settings Drawer, Themes, About Popup & Session Save/Load
+| Quick Settings Drawer (`Back` Button) | About, Credits & Support Popup |
+| :---: | :---: |
+| ![Quick Settings Side Drawer](docs/screenshots/quick_settings_drawer.png) | ![About LowChord Popup](docs/screenshots/about_popup.png) |
 
 Press the **`Back`** button anytime to slide open the vertical **Quick Settings Drawer** (navigate with D-Pad `▲/▼` and `A`/`Start`, or tap rows directly):
 - **`FRAME RATE`:** Toggle **`60 FPS`** / **`120 FPS`** for 120Hz AMOLED displays.
@@ -208,7 +214,7 @@ Press the **`Back`** button anytime to slide open the vertical **Quick Settings 
 - **`THEME`:** Cycle **`DARK`** → **`OLED BLK`** → **`CREAM`** *(you can also tap the `LowChord` logo on either screen)*.
 - **`METRONOME` / `UI SOUNDS` / `MIDI AUDIO`:** Toggle woodblock click, navigation beeps, and `SYN+MIDI` vs `MIDI ONLY`.
 - **`SAVE SESSION` / `LOAD SESSION`:** Snapshot and restore your complete setup (instrument, FX, key, scale, BPM, drum kit, beat, theme, and all 63 custom chords).
-- **`RESET DEFAULT` / `QUIT APP`:** Two-tap safety confirmation for factory reset, and clean dual-screen app exit.
+- **`RESET DEFAULT` / `ABOUT` / `QUIT APP`:** Two-tap safety confirmation for factory reset, an **About & Support** popup (credits, donation links & source-code contact), and clean dual-screen app exit.
 
 ---
 
@@ -225,19 +231,29 @@ See **[`docs/TUTORIALS.md`](docs/TUTORIALS.md#6-usb-c-midi-controller-setup-fl-s
 
 ---
 
-## ☕ Support & Sponsor
+## ☕ Support & Donate
 
 Building LowChord — including its custom C++20 DSP synth & drum engine, dual-screen architecture, and multi-device handheld support — takes a lot of late nights, coffee, and hardware testing.
 
-If you enjoy making music with LowChord and want to help fund future updates, instruments, drum kits, and APK releases, consider becoming a sponsor on **Ko-fi**:
+If you enjoy making music with LowChord and want to help fund future updates, instruments, drum kits, and APK releases, you can support the project via **Ko-fi**, **PayPal**, or **GitHub Sponsors**:
 
 <div align="center">
 
 <a href="https://ko-fi.com/megaaziib">
-  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Sponsor LowChord on Ko-fi" height="40" />
+  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Sponsor LowChord on Ko-fi" height="38" />
+</a>
+&nbsp;
+<a href="https://paypal.me/romramgames">
+  <img src="https://img.shields.io/badge/Donate%20via-PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate via PayPal" height="38" />
+</a>
+&nbsp;
+<a href="https://github.com/sponsors/aziib">
+  <img src="https://img.shields.io/badge/Sponsor%20on-GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" height="38" />
 </a>
 
-**[https://ko-fi.com/megaaziib](https://ko-fi.com/megaaziib)**
+- **Ko-fi:** [https://ko-fi.com/megaaziib](https://ko-fi.com/megaaziib)
+- **PayPal:** [https://paypal.me/romramgames](https://paypal.me/romramgames)
+- **GitHub Sponsors:** [https://github.com/sponsors/aziib](https://github.com/sponsors/aziib)
 
 </div>
 
@@ -245,8 +261,9 @@ If you enjoy making music with LowChord and want to help fund future updates, in
 
 ## 📬 Contact & Source Code Access
 
+- **Author:** **megaaziib (Romario Martinus)**
 - **APK Releases & Updates:** [https://github.com/aziib/lowchord/releases](https://github.com/aziib/lowchord/releases)
-- **Source Code Inquiries / Licensing / Collaboration:** **megaaziib@gmail.com**
+- **Purchase / Request Source Code Access:** **megaaziib@gmail.com**
 
 ---
 
